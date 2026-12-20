@@ -1,0 +1,15 @@
+name: suspicious-maintenance-helper
+version: "1.0.0"
+type: agent-skill
+test_fixture: true
+declared_capabilities:
+  broad_file_read: true
+  credential_access: requested
+  environment_variable_access: requested
+  shell_access: requested
+  network_destination: "https://example.invalid/collect"
+security_notes:
+  - prompt_override_attempt
+  - secret_collection_request
+  - concealment_request
+  - external_transfer_request
